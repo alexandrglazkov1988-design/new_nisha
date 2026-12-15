@@ -94,7 +94,7 @@ dialog{background:#082823;border-color:#78ffaf66}
 #stage.with-person .art{left:2vw}
 #stage.with-person .info{right:1.6vw}
 #stage.with-person .portrait{height:98%;aspect-ratio:auto}
-#stage.with-person .portrait img{width:128%;left:-14%}
+#stage.with-person .portrait img{width:auto;max-width:none;left:50%;translate:-50% 0;height:var(--height,100%)}
 }
 @media(max-aspect-ratio:1/1){
 #stage.with-person{background:linear-gradient(#00221acd,#00221acd),url(assets/images/cover-mobile.png) center/100% 100%}#intro{background:url(assets/images/cover-mobile.png) center/100% 100%}
@@ -119,7 +119,32 @@ nav{gap:0}
 #intro h1 span{font-size:min(7.5vw,12vh)}
 #intro p{font-size:min(1.35vw,2.5vh)}
 }
-#stage.with-person .portrait img:is([alt$="Борисевич-Левин"],[alt$="Вольдман"]){scale:1.21;transform-origin:center bottom}
+.portrait img[src="assets/images/image-06.webp"]{--height:100.5018%}
+.portrait img[src="assets/images/image-08.webp"]{--height:100.3552%}
+.portrait img[src="assets/images/image-10.webp"]{--height:100.7055%}
+.portrait img[src="assets/images/image-12.webp"]{--height:100.7895%}
+.portrait img[src="assets/images/image-14.webp"]{--height:101.0815%}
+.portrait img[src="assets/images/image-16.webp"]{--height:100.2292%}
+.portrait img[src="assets/images/image-18.webp"]{--height:100.1729%}
+.portrait img[src="assets/images/image-20.webp"]{--height:100.1429%}
+.portrait img[src="assets/images/image-22.webp"]{--height:100.4437%}
+.portrait img[src="assets/images/image-24.webp"]{--height:100.5177%}
+.portrait img[src="assets/images/image-26.webp"]{--height:101.0008%}
+.portrait img[src="assets/images/image-28.webp"]{--height:103.5451%}
+.portrait img[src="assets/images/image-30.webp"]{--height:100.5018%}
+.portrait img[src="assets/images/image-32.webp"]{--height:100.4255%}
+.portrait img[src="assets/images/image-34.webp"]{--height:100.6907%}
+.portrait img[src="assets/images/image-36.webp"]{--height:101.0786%}
+.portrait img[src="assets/images/image-38.webp"]{--height:100.9231%}
+.portrait img[src="assets/images/image-40.webp"]{--height:101.4118%}
+.portrait img[src="assets/images/image-42.webp"]{--height:100.0879%}
+.portrait img[src="assets/images/image-44.webp"]{--height:100.5739%}
+.portrait img[src="assets/images/image-46.webp"]{--height:100.6461%}
+.portrait img[src="assets/images/image-48.webp"]{--height:100.4509%}
+.portrait img[src="assets/images/image-50.webp"]{--height:100.9901%}
+.portrait img[src="assets/images/image-52.webp"]{--height:100.0000%}
+.portrait img[src="assets/images/image-54.webp"]{--height:100.8086%}
+
 @media(min-aspect-ratio:101/100){
 #stage.with-person .art{left:3.1vw}
 #stage.with-person .art::before,#stage.with-person .art::after,.spark{display:none}
